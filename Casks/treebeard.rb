@@ -1,12 +1,12 @@
 cask "treebeard" do
-  version "0.2.0"
-  sha256 "PLACEHOLDER_SHA256"
+  version "0.2.2"
+  sha256 "6d1a59b2a02335df5ef5b74f33ce33aca4c85725c9d5b834d0dfc3b41b767b07"
 
   desc "Isolating AI wizards that should know better - Ephemeral Git worktree environments with FUSE overlay filesystem"
   homepage "https://github.com/divmain/treebeard"
   
   # URL will be dynamically updated by automation
-  url "https://github.com/divmain/homebrew-treebeard/releases/download/v0.2.0/treebeard-aarch64-apple-darwin.tar.gz"
+  url "https://github.com/divmain/homebrew-treebeard/releases/download/v0.2.2/treebeard-aarch64-apple-darwin.tar.gz"
     
   depends_on macos: ">= :sequoia"
   depends_on arch: :arm64
